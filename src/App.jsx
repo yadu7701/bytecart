@@ -1,8 +1,9 @@
+import Home from "./pages/Home";
+
 function App() {
   return (
     <div>
-      <h1>ByteCart 🤖🛒</h1>
-      <p>Day 1: Setup complete!</p>
+      <Home />
     </div>
   );
 }
